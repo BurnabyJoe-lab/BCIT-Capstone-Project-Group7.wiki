@@ -61,3 +61,24 @@ After completing the SSL VPN initial config, we still need to put a policy in pl
 
 After ensuring that the policy is enacted and correct, you should now access the client that you wish to use as a remote client, this would be connected to port 2 in our case.
 After going to the fortinet website, we will download the remoteclient software so that we can login 
+
+After installing FortiClient, enter the details of the VPN, including its port number and address 
+
+![Step16](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/RemoteAccess/Step16%20-%20FortiClient.png?raw=true)
+
+After configuring the VPN connection details, enter the credentials for your user account 
+
+![Step17](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/RemoteAccess/Step17%20-%20Client%20Login.png?raw=true) 
+
+After inputting the correct credentials, wait for the connection to be made
+
+![Step18](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/RemoteAccess/Step18%20-%20Connect.png?raw=true)
+
+Once connected test a ping from the client
+
+![Step19](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/RemoteAccess/Step19%20-%20Ping.png?raw=true)
+
+You're all set! This is what a successful connection looks like in the GUI of FortiClient for windows
+
+![Step20](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/RemoteAccess/Step20%20-%20Confirm.png?raw=true)
+
