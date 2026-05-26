@@ -18,19 +18,15 @@ Under Logging Options, select All Sessions as Log Allowed Traffic
 Open FortiGate CLI Console on the right hand corner
 Set syslog port to the desired port number
 
-
-
-
-
-
+![CLI](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/AttackSimulation/FortiGate/Step4%20-%20CLI%20Console.png?raw=true)
 
 
 To enable DOS filtering - System - Feature Visibility 
 Toggle on DoS Policy
 
+![DOSPOLICY](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/AttackSimulation/FortiGate/Step5%20-%20Enable%20DoS%20filter.png?raw=true)
 
-
-
+![Anomaly](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/AttackSimulation/FortiGate/Step6%20-%20Anomaly.png?raw=true)
 
 
 IPv4 DoS Policy will appear under Policy & Objects 
@@ -38,7 +34,10 @@ Give it a name
 Change incoming interface to the interface to the Internal (The branch site LAN interface)
 Determine destination address and service 
 
+![Policy](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/AttackSimulation/FortiGate/Step7%20-%20DoS%20policy.png?raw=true)
 
 Now the nmap traffic from kali will be marked as anomaly and appear under Log & Report -Anomaly
 
 For the brute force traffic form Kali, FortiGate will still receive under Forward Traffic.
+
+![BruteForce](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/AttackSimulation/FortiGate/Step7%20-%20DoS%20policy.png?raw=true)
