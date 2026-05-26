@@ -62,6 +62,10 @@ For a more detailed Step by Step installation - You may follow this guide from t
 
 [Installing Apache - Aden Padilla - Ubuntu Tutorials ](https://ubuntu.com/tutorials/install-and-configure-apache#1-overview)
 
+If you're having issues with Apache, ensure that the correct static IP is set on the server's interface(s). 
+Additionally, you will need to ensure that Apache is indeed listening on ports 80 and 443. 
+If you're continuing to have issues, you may need to ensure that firewall rules are not blocking inbound traffic. 
+
 Since we are doing this just for testing purposes, we don't need to go too crazy with the cusomization, as the default Apache splash page is enough for our testing purposes. 
 
 ![Test1](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/DMZ/Apache%20HTTP.png?raw=true)
@@ -73,3 +77,5 @@ HTTP
 HTTPS 
 
 Accessing this from our PC on the 192.168.1.x network shows that an internal user may access the DMZ as intended. 
+
+
