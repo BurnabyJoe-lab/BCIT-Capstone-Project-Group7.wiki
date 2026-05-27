@@ -81,3 +81,25 @@ Accessing this from our PC on the 192.168.1.x network shows that an internal use
 To Install a SSH server it would be incredibly easy, you would just need a different IP on the same device, In this scenario we were testing with a laptop which had only one ethernet input, however, if you had another additional port you could assign it another static IP. such as 10.77.77.17/24, and add a port mapping for port 22. 
 
 [SSH Server Install Guide - Syed Asif for Medium.com](https://medium.com/@sydasif78/getting-started-with-openssh-a-guide-for-network-engineers-1ed524080529)
+
+
+
+Installing SSH server 
+
+Here we are ensuring that the ssh client is installed, and this output confirms that it’s running for us 
+
+
+After this, we can install the openssh server package 
+
+
+The SSH service wasn’t running, it is critical that we get it going with the “systemctl enable –now” command 
+
+Here we are ensuring that SSH is listening on port 22 
+
+To confirm connection to our ssh server, which we installed on our Apache server we would use the SAME address
+
+From our pc 
+
+``ssh johnpork@10.77.77.7 ``
+
+
