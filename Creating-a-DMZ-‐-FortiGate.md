@@ -78,4 +78,6 @@ HTTPS
 
 Accessing this from our PC on the 192.168.1.x network shows that an internal user may access the DMZ as intended. 
 
+To Install a SSH server it would be incredibly easy, you would just need a different IP on the same device, In this scenario we were testing with a laptop which had only one ethernet input, however, if you had another additional port you could assign it another static IP. such as 10.77.77.17/24, and add a port mapping for port 22. 
 
+[SSH Server Install Guide - Syed Asif for Medium.com](https://medium.com/@sydasif78/getting-started-with-openssh-a-guide-for-network-engineers-1ed524080529)
