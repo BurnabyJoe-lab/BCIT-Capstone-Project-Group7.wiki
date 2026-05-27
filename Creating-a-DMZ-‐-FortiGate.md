@@ -78,23 +78,29 @@ HTTPS
 
 Accessing this from our PC on the 192.168.1.x network shows that an internal user may access the DMZ as intended. 
 
-To Install a SSH server it would be incredibly easy, you would just need a different IP on the same device, In this scenario we were testing with a laptop which had only one ethernet input, however, if you had another additional port you could assign it another static IP. such as 10.77.77.17/24, and add a port mapping for port 22. 
+To Install a SSH server it would be incredibly easy, We can simply install it on the same system that is running Apache. 
 
 [SSH Server Install Guide - Syed Asif for Medium.com](https://medium.com/@sydasif78/getting-started-with-openssh-a-guide-for-network-engineers-1ed524080529)
-
 
 
 Installing SSH server 
 
 Here we are ensuring that the ssh client is installed, and this output confirms that it’s running for us 
 
+![Step2](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/DMZ/SSHApache/Step2%20-%20SSHCLIENT.png?raw=true)
 
 After this, we can install the openssh server package 
 
+![Step3](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/DMZ/SSHApache/Step3%20-%20SSHSERVER.png?raw=true)
 
 The SSH service wasn’t running, it is critical that we get it going with the “systemctl enable –now” command 
 
+![Step4](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/DMZ/SSHApache/Step4%20-%20SSHEnable.png?raw=true)
+
 Here we are ensuring that SSH is listening on port 22 
+
+![Step5](https://github.com/BurnabyJoe-lab/BCIT-Capstone-Project-Group7/blob/main/screenshots/DMZ/SSHApache/Step5%20-%20SSH%20Listen.png?raw=true)
+
 
 To confirm connection to our ssh server, which we installed on our Apache server we would use the SAME address
 
